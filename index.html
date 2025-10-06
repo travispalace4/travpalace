@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="A fun, modern one-page portfolio for a 13-year-old maker." />
+  <meta name="theme-color" id="meta-theme-color" content="#0ea5e9" />
+  <title>Young Maker Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Go to home">Young Maker</a>
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button id="themeToggle" class="icon-button" aria-pressed="false" aria-label="Toggle dark mode">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+            <path d="M6.76 4.84l-1.8-1.79-1.41 1.41 1.79 1.8 1.42-1.42zm10.48 0l1.79-1.8 1.41 1.41-1.8 1.79-1.4-1.4zM12 4V1h-0v3h0zm0 19v-3h0v3h0zM4 12H1v0h3v0zm19 0h-3v0h3v0zM6.76 19.16l-1.42 1.42-1.79-1.8 1.41-1.41 1.8 1.79zm10.48 0l1.4 1.4 1.8-1.79-1.41-1.41-1.79 1.8zM12 8a4 4 0 100 8 4 4 0 000-8z" fill="currentColor"/>
+          </svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" fill="currentColor"/>
+          </svg>
+        </button>
+        <a class="btn btn-primary" href="#contact">Contact me</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="home" class="hero section reveal">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="badge">13-year-old • Student • Maker</span>
+          <h1>Hi, I'm <span class="highlight">Alex</span> 👋</h1>
+          <p class="lead">I love building <strong>games</strong>, <strong>robots</strong>, and <strong>websites</strong>. Welcome to my little corner of the internet!</p>
+          <div class="cta-group">
+            <a class="btn btn-primary" href="#projects">See my projects</a>
+            <button id="resumeBtn" class="btn btn-ghost" type="button">Download resume</button>
+          </div>
+          <ul class="quick-facts">
+            <li>📍 Based in Your City</li>
+            <li>🎮 Favorite: Scratch & Roblox Studio</li>
+            <li>🤖 Learning: Python & Arduino</li>
+          </ul>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="avatar">
+            <span class="avatar-emoji" role="img" aria-label="Coder">🧑‍💻</span>
+          </div>
+          <div class="floating-card">
+            <span>Building something cool...</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section reveal">
+      <div class="container">
+        <h2>About me</h2>
+        <p>
+          I'm Alex, a curious 13-year-old who enjoys creating things with code and electronics.
+          When I'm not at school, you'll find me experimenting with Scratch games, Python scripts,
+          and Arduino projects. I love learning by doing and sharing what I make.
+        </p>
+        <p>
+          My goals this year are to publish a small game, build a line-following robot,
+          and make this website even better. If you have ideas or want to collaborate,
+          feel free to reach out!
+        </p>
+      </div>
+    </section>
+
+    <section id="projects" class="section reveal">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+          <article class="card">
+            <div class="card-media placeholder gradient-1" aria-hidden="true"></div>
+            <div class="card-body">
+              <h3>Snake Game (Python)</h3>
+              <p>A classic Snake game built with Python and Pygame. Features food spawning and score tracking.</p>
+              <ul class="tags">
+                <li>Python</li>
+                <li>Pygame</li>
+              </ul>
+              <div class="card-actions">
+                <a class="btn btn-small" href="#" aria-disabled="true">View code</a>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-media placeholder gradient-2" aria-hidden="true"></div>
+            <div class="card-body">
+              <h3>Platformer (Scratch)</h3>
+              <p>A colorful 2D platformer with coins and enemies. Made in Scratch with custom sprites.</p>
+              <ul class="tags">
+                <li>Scratch</li>
+                <li>Game Design</li>
+              </ul>
+              <div class="card-actions">
+                <a class="btn btn-small" href="#" aria-disabled="true">Play</a>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-media placeholder gradient-3" aria-hidden="true"></div>
+            <div class="card-body">
+              <h3>Line-Following Robot</h3>
+              <p>A small robot that follows a black line using infrared sensors and an Arduino.</p>
+              <ul class="tags">
+                <li>Arduino</li>
+                <li>Electronics</li>
+              </ul>
+              <div class="card-actions">
+                <a class="btn btn-small" href="#" aria-disabled="true">See build</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section reveal">
+      <div class="container">
+        <h2>Skills</h2>
+        <ul class="skills">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>Scratch</li>
+          <li>Python</li>
+          <li>Arduino</li>
+          <li>Roblox Studio</li>
+          <li>Git</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section reveal">
+      <div class="container contact-card">
+        <h2>Contact</h2>
+        <p>Want to say hi or share an idea? Reach me here:</p>
+        <ul class="contact-list">
+          <li>📧 Email: <a href="mailto:youremail@example.com">youremail@example.com</a></li>
+          <li>🐙 GitHub: <a href="https://github.com/yourhandle" target="_blank" rel="noreferrer noopener">github.com/yourhandle</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Alex • Made with ❤️ and curiosity.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
